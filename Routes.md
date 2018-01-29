@@ -11,20 +11,20 @@
 # Backend Routes
 
 ## Users
-POST /api/users - sign up a user
+* POST /api/users - sign up a user
 
 ## Locations
-GET /api/locations/:locationid - specific property
-GET /api/locations - all properties that match filters
-POST api/locations - creating a new location
-PATCH api/locations/:locationid - update a new location
-DELETE api/locations/:locationid - delete a location
+* GET /api/locations/:locationid - specific property
+* GET /api/locations - all properties that match filters
+* POST api/locations - creating a new location
+* PATCH api/locations/:locationid - update a new location
+* DELETE api/locations/:locationid - delete a location
 
 ## Session
-DELETE /api/session - logout user
-POST /api/session - login user
+* DELETE /api/session - logout user
+* POST /api/session - login user
 
 ## Reviews
-GET /api/locations/:locationid/review - all reviews for location
-POST /api/locations/:locationid/review - create review for location
-PATCH /api/locations/:locationid/review - update a review for location
+* GET /api/locations/:locationid/review - all reviews for location
+* POST /api/locations/:locationid/review - create review for location
+* PATCH /api/locations/:locationid/review - update a review for location
