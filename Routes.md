@@ -7,8 +7,3 @@
 * /locations/city/:locationId/reviews - reviews on specific property
 * /locations/city/:locationId/reviews/new - create new review
 * /user/:userId - signed in user profile
-
-`{ 
-hmmm
-jljkljli 
-jljklk j }`
