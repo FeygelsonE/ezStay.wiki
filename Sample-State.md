@@ -22,7 +22,7 @@
          title: "Miami Dream home",
          description: "The best place to stay during vacation..",
          address: "345 Miami Drive",
-         price: 00,
+         price: 400,
          rooms: 10,
          baths: 5,
          guests: 10,
