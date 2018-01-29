@@ -1,56 +1,68 @@
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-        likes: 12,
-        // current_user_likes allows us to know whether to post or delete a user's like!
-        current_user_likes: false
+        first: "Emmanuel",
+        last: "Feygelson",
+        phone: "555-333-7777",
+        email: "default@gmail.com"
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25,
-        likes: 45,
-        current_user_likes: true
+        first: "Anon",
+        last: "Ymous",
+        phone: "777-555-3333",
+        email: "default2@gmail.com"
       },
-      3: {
-        id: 3,
-        body: "mayhaps I will sleep for the winter",
-        author_id: 25,
-        likes: 16,
-        current_user_likes: true
+    },
+    locations: {
+      1: {
+        id: 1,
+        title: "Miami Dream home",
+        description: "The best place to stay during vacation..",
+        address: "345 Miami Drive",
+        price: $400,
+        rooms: 10,
+        baths: 5,
+        guests: 10,
+        amenities: {
+                     kitchen: true,
+                     wifi: true,
+                     a/c: true,
+                   },
+        host_id: 54,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+    reviews: {
+          123: {
+                  id: 123,
+                  user_id: 1576,
+                  location_id: 4487,
+                  title: "Pleasant experience overall"
+                  body: "Clean home except for there was dog hair..."
+               }
       }
-      23: {
-        id: 23,
-        username: "blue_parakeet",
-        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+   bookings: {
+          15: {
+                  id: 15,
+                  start: 01/28/2018,
+                  end: 02/03/2018,
+                  user_id: 18,
+                  location_id: 176
+               }
       }
-    }
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    not_available: ["Selected location is not available"],
   },
   session: {
-    id: 57,
-    username: "blue_hawk",
-    img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+    id: 100,
+    username: "feygelsone",
+    email: "sample@gmail.com"
   }
+}
