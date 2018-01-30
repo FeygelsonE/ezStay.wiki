@@ -9,6 +9,12 @@
 * session_token: string
 * host: boolean
 
+|Name|Type|Details|
+|---|---|---|---|---|
+|id|string|not nul, primary key|
+|email|string|not null|
+|first_name|string|not null|
+
 # Locations
 * id: integer
 * host_id: integer
