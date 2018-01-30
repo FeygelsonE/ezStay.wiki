@@ -1,6 +1,24 @@
-* Spots
-* Bookings
-* Spots search (by location & availability) & Google Maps on search
-* Reviews
-* Bonus: Messaging
-* Bonus: User/host profiles
+## Spots
+* Users can create their own spots
+* Users can view other's spots
+* Users can review spots
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+## Bookings
+* Users can book available spots
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+## Spots search (by location & availability) & Google Maps on search
+* Users can search for spots filtering by location and available dates, or use the provided google map
+* Spots that meet criteria are shown under the search tool
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+## Reviews
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+## Bonus: Messaging
+## Bonus: User/host profiles
