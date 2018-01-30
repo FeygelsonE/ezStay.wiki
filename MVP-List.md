@@ -17,6 +17,9 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ## Reviews
+* All reviews are visible for users to see
+* Users can write and edit reviews
+* Users can add a rating to the review
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
