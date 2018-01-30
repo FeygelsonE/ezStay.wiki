@@ -30,7 +30,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `user_id`         | integer   | not null, foreign key     |
-| `location_id`     | integer   | not null, foreign key     |             
+| `location_id`     | integer   | not null, foreign key, index     |             
 | `title`           | string    | not null                  |
 | `body`            | text      | not null                  |
 
@@ -39,6 +39,6 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `user_id`         | integer   | not null, foreign key     |
-| `location_id`     | integer   | not null, foreign key     |             
+| `location_id`     | integer   | not null, foreign key, index     |             
 | `start_date`      | date      | not null                  |
 | `end_date`        | date      | not null                  |
