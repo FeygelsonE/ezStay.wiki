@@ -1,29 +1,29 @@
-# Functional Component Hierarcy
+## Functional Component Hierarcy
 + `Root`
   + `App`
     + `NavBar`
     + `MainPage`
     + `Footer`
 
-# NavBar
+## NavBar
  + `Components`
     + `SessionButtonsContainer & SessionButtons`
     + `LocationSearchContainer & LocationSearch`
 
-# MainPage
+## MainPage
  + `Components`
     + `Locations`
     + `Reviews`
     + `Google Map`
     + `Picture`
 
-# Session
+## Session
  + `SessionFormContainer & SessionForm`
     + `Route: /#/login and /#/signup`
     + `State: errors.login`
 
-#LocationSearch
+## LocationSearch
  + `LocationSearchIndexContainer & LocationSearchIndex`
     + `Route: /#/`
 
-#Footer
+## Footer
