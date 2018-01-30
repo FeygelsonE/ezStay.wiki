@@ -21,4 +21,10 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ## Bonus: Messaging
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ## Bonus: User/host profiles
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
