@@ -9,11 +9,16 @@
 * session_token: string
 * host: boolean
 
-|Name|Type|Details|
-|---|---|---|---|---|
-|id|string|not nul, primary key|
-|email|string|not null|
-|first_name|string|not null|
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `email`        | string    | not null, indexed         |
+| `password_digest`           | string    | not null, indexed, unique |
+| `first_name`         | string    | not null                  |             
+| `last_name` | string    | not null                  |
+| `phone_number`   | string    | not null, indexed, unique |
+| `image_url`      | datetime  | not null                  |
+| `session_token`      | datetime  | not null                  |
 
 # Locations
 * id: integer
