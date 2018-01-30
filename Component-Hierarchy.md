@@ -1,14 +1,29 @@
-# Session Form
-* Route: Login
-* Route: Sign up
+# Functional Component Hierarcy
++ `Root`
+  + `App`
+    + `NavBar`
+    + `MainPage`
+    + `Footer`
 
-# Locations
-* Route: Locations
-* State: Users, locations
+# NavBar
+ + `Components`
+    + `SessionButtonsContainer & SessionButtons`
+    + `LocationSearchContainer & LocationSearch`
 
-# Reviews
-* Route: Reviews
+# MainPage
+ + `Components`
+    + `Locations`
+    + `Reviews`
+    + `Google Map`
+    + `Picture`
 
-# Bookings
-* Route: Bookings
-* State: Bookings, start/end dates, user
+# Session
+ + `SessionFormContainer & SessionForm`
+    + `Route: /#/login and /#/signup`
+    + `State: errors.login`
+
+#LocationSearch
+ + `LocationSearchIndexContainer & LocationSearchIndex`
+    + `Route: /#/`
+
+#Footer
