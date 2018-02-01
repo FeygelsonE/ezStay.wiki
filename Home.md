@@ -1,5 +1,7 @@
 Welcome to the ezStay wiki!
 
+https://ezstay.herokuapp.com/
+
 # ezStay
 
 * [Component Hierarchy](https://github.com/FeygelsonE/ezStay/wiki/Component-Hierarchy)
